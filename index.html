@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profil Saya</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav>
+      <ul>
+        <li><a href="index.html" class="active">Profil</a></li>
+        <li><a href="personal.html">Personal</a></li>
+        <li><a href="keluarga.html">Keluarga</a></li>
+        <li><a href="teman.html">Teman</a></li>
+        <li><a href="hobi.html">Hobi</a></li>
+      </ul>
+    </nav>
+
+    <div class="container">
+      <section class="profil-box">
+        <img src="img/irfan.jpeg" alt="Foto Saya" class="foto-profil" />
+        <h1>Oesman</h1>
+        <p class="jurusan">Teknik Informatika · Politeknik Negeri Jakarta</p>
+        <p class="bio">
+          Mahasiswa aktif yang gemar coding, eksplorasi teknologi, dan bermain
+          game simulasi di waktu luang.
+        </p>
+      </section>
+
+      <section>
+        <h2>Tentang Saya</h2>
+        <table class="tabel-info">
+          <tr>
+            <td>Nama</td>
+            <td>Irfan Oesman Asa</td>
+          </tr>
+          <tr>
+            <td>Kota</td>
+            <td>Bogor, Jawa Barat</td>
+          </tr>
+          <tr>
+            <td>Kampus</td>
+            <td>Politeknik Negeri Jakarta</td>
+          </tr>
+          <tr>
+            <td>Prodi</td>
+            <td>Teknik Informatika</td>
+          </tr>
+          <tr>
+            <td>Angkatan</td>
+            <td>2025</td>
+          </tr>
+        </table>
+      </section>
+
+      <!-- KEAHLIAN -->
+      <section>
+        <h2>Keahlian</h2>
+        <ul class="list-keahlian">
+          <li>C++ &amp; Struktur Data</li>
+          <li>HTML, CSS, Web Development</li>
+          <li>Database &amp; SQL</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Hubungi Saya</h2>
+
+        <form action="" method="post" style="padding: 0 12px">
+          <div class="form-group">
+            <label for="nama">Nama Lengkap</label>
+            <input
+              type="text"
+              id="nama"
+              name="nama"
+              placeholder="Masukkan nama lengkap"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="contoh@email.com"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="pesan">Pesan</label>
+            <textarea
+              id="pesan"
+              name="pesan"
+              placeholder="Tulis pesanmu di sini..."
+            ></textarea>
+          </div>
+
+          <button type="submit" class="btn-kirim">Kirim Pesan</button>
+        </form>
+      </section>
+
+    </div>
+
+    <footer>
+      <p>© 2026 Oesman · Politeknik Negeri Jakarta</p>
+    </footer>
+  </body>
+</html>
